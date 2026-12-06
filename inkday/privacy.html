@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkday プライバシーポリシー | PoteVan</title>
+<meta name="description" content="スケジュール帳アプリ Inkday のプライバシーポリシー。扱う情報と、送り先について。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1 class="app">Inkday</h1>
+  <p class="t">プライバシーポリシー</p>
+  <p class="meta">PoteVan ・ 制定 2026 年 12 月 6 日</p>
+</header>
+
+<main>
+<section class="lead">
+  <p>Inkday(以下「このアプリ」)は、予定を切手シートのように見るスケジュール帳です。</p>
+  <p>このアプリの作り手(PoteVan)は、サーバーを持たず、あなたの予定・写真・位置などを受け取りません。</p>
+  <p>広告(Google AdMob)と天気予報(気象庁)のために、下に書く情報だけが、それぞれの会社・機関へ送られます。</p>
+</section>
+
+<p class="hint">荷札を押すと開きます</p>
+
+<details class="c1" open>
+  <summary><span class="n">01</span><h2>予定</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>予定(題名・日時・場所・メモ・繰り返し・通知・色)は、スマホのカレンダーに保存します。このアプリの中には写しを持ちません。</p>
+    <ul>
+      <li>Google アカウントのカレンダーを選んだ予定は、Android の同期の仕組みで Google カレンダーに送られます(Google のプライバシーポリシーが適用されます)。</li>
+      <li>「端末内」のカレンダーを選んだ予定は、Google に送られません。</li>
+      <li>作り手には、どの予定も送られません。</li>
+    </ul>
+  </div>
+</details>
+
+<details class="c2">
+  <summary><span class="n">02</span><h2>設定・スタンプ・写真</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>分類の名前などの設定、日付に押したスタンプ、予定に付けた写真、通知の予約は、スマホの中だけに、暗号化(AES-256-GCM。鍵は Android Keystore に置き、端末の外へ出ません)して保存します。どこにも送りません。</p>
+    <ul>
+      <li>写真は、選んだときに縮めて作り直し、撮影場所などの情報(Exif)を取り除きます。</li>
+      <li>ホーム画面のウィジェットに渡す表示用の値(表示するカレンダーの番号・週の始まり・配色・今日の天気)は、暗号化せずに、スマホの中のこのアプリ専用の場所に置きます。ウィジェットに出すスタンプは暗号化します。</li>
+      <li>これらは、端末のバックアップにも、機種変更のときの端末間の転送にも含めません。アプリを消すと、一緒に消えます。</li>
+    </ul>
+  </div>
+</details>
+
+<details class="c3">
+  <summary><span class="n">03</span><h2>位置情報と天気</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>天気予報は、初めはオフです。オンにしたときだけ、次のように使います。</p>
+    <ul>
+      <li>大まかな位置を、天気の地域を決めるためだけに使います。位置はスマホの中で地域の番号に変え、そのまま捨てます。位置そのものは、保存も送信もしません。</li>
+      <li>地域の番号を気象庁(www.jma.go.jp)へ HTTPS で送り、予報を受け取ります。今日の気温のために、その地域の観測地点の番号と日付・時刻も、気象庁(アメダス)へ送ります。このとき、通信の仕組み上、端末の IP アドレスが気象庁に届きます。</li>
+      <li>地域は、位置を使わずに、設定で選ぶこともできます。</li>
+    </ul>
+  </div>
+</details>
+
+<details class="c4">
+  <summary><span class="n">04</span><h2>広告(Google AdMob)</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>画面の下に、Google AdMob の広告を出します。広告を出すために、Google が次の情報を集めます。</p>
+    <ul>
+      <li>広告 ID(端末ごとの、広告のための番号)</li>
+      <li>端末の情報(機種・OS・言語など)と IP アドレス(おおよその地域)</li>
+      <li>広告を見た・押したという記録</li>
+    </ul>
+    <p>予定・スタンプ・写真・天気の地域は、広告のために送りません。</p>
+    <p>Google による情報の扱いは、Google のページ「<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のパートナーのサイトやアプリからの情報の使用</a>」をご覧ください。</p>
+    <p>広告 ID は、Android の設定(「Google」→「広告」など。機種によって名前が違います)で、削除・リセットできます。</p>
+  </div>
+</details>
+
+<details class="c5">
+  <summary><span class="n">05</span><h2>地図・共有</h2><span class="ar"></span></summary>
+  <div class="body">
+    <ul>
+      <li>「地図」を押したときだけ、予定の場所の文字を Google マップへ渡します(題名・日時は渡しません)。</li>
+      <li>Google マップなどから共有された場所は、名前と住所を入力画面に入れるだけで、自動では保存しません。</li>
+    </ul>
+  </div>
+</details>
+
+<details class="c1">
+  <summary><span class="n">06</span><h2>作り手が受け取らないもの</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>このアプリには、利用状況の分析や、異常終了の報告を送る仕組みはありません。作り手は、あなたの情報を集めず、売ったり人に渡したりしません。</p>
+  </div>
+</details>
+
+<details class="c2">
+  <summary><span class="n">07</span><h2>お子さま</h2><span class="ar"></span></summary>
+  <div class="body">
+    <p>このアプリは、13 歳未満のお子さまを対象にしていません。お子さまの情報を、意図して集めることはありません。</p>
+  </div>
+</details>
+
+<details class="c3">
+  <summary><span class="n">08</span><h2>消し方・変更・連絡先</h2><span class="ar"></span></summary>
+  <div class="body">
+    <ul>
+      <li>アプリの中のデータは、アプリを消すと消えます。予定は、スマホのカレンダー(Google カレンダーなど)から消せます。</li>
+      <li>このポリシーを変えるときは、このページで知らせ、日付を改めます。</li>
+      <li>お問い合わせ: <a href="mailto:potevanlab@gmail.com">potevanlab@gmail.com</a></li>
+    </ul>
+  </div>
+</details>
+</main>
+
+<footer>
+  <p>© 2026 PoteVan ・ フォント: Yusei Magic・DotGothic16(SIL Open Font License。<a href="../assets/fonts/YuseiMagic-OFL.txt">Yusei Magic</a>・<a href="../assets/fonts/DotGothic16-OFL.txt">DotGothic16</a>)</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+/* PoteVan のアプリのページの共通の見た目(JavaScript は使わない。CSS が読めなくても、見出しと本文の順に読める) */
+@font-face { font-family: 'Yusei'; src: url('fonts/yusei_magic.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Dot'; src: url('fonts/dot_gothic16.ttf') format('truetype'); font-display: swap; }
+:root { --bg: #5E3B4E; --paper: #efe5cf; --ink: #2b2622; --seal: #b3401f; --air: #2f5d8a; --print: #47604F; --kraft: #c9a36b; --shadow: rgba(20, 8, 14, .45); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif; line-height: 1.75; }
+a { color: var(--air); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 22px 16px 48px; }
+header { color: var(--paper); margin-bottom: 18px; }
+header .app { font-family: 'Yusei', sans-serif; font-size: 40px; line-height: 1.1; margin: 0; font-weight: normal; }
+header .t { font-family: 'Yusei', sans-serif; font-size: 22px; margin: 0; font-weight: normal; }
+header .meta { font-family: 'Dot', monospace; font-size: 13px; margin: 4px 0 0; opacity: .9; }
+.lead { background: var(--paper); padding: 14px 16px 4px; box-shadow: 5px 6px 0 var(--shadow); margin-bottom: 18px; font-size: 15px; }
+.lead p, .body p { margin: 0 0 .7em; }
+.body { overflow-wrap: anywhere; }
+.body ul { margin: 0 0 .7em; padding-left: 1.3em; }
+.hint { color: var(--paper); font-family: 'Dot', monospace; font-size: 12px; margin: 0 0 10px; opacity: .9; }
+/* 荷札(details)。押すと、その場で開く。JavaScript なしで動く */
+details { margin: 0 0 12px; }
+summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 16px 8px 40px; background: var(--paper); position: relative; box-shadow: 4px 5px 0 var(--shadow);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); border-right: 8px solid var(--c, var(--air)); }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: ''; position: absolute; left: 14px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 2px var(--kraft); }
+summary .n { font-family: 'Dot', monospace; font-size: 13px; color: var(--c, var(--air)); }
+summary h2 { font-family: 'Yusei', sans-serif; font-weight: normal; font-size: 17px; margin: 0; flex: 1; }
+summary .ar { font-family: 'Dot', monospace; font-size: 13px; color: var(--seal); }
+details[open] summary .ar::after { content: '閉じる'; }
+details:not([open]) summary .ar::after { content: '開く'; }
+summary:focus-visible { outline: 3px solid var(--kraft); outline-offset: 3px; }
+details .body { background: var(--paper); margin: 0 8px; padding: 14px 16px 6px; border-top: 1.5px dashed var(--ink); box-shadow: 4px 5px 0 var(--shadow); }
+.c1 { --c: #2f5d8a; } .c2 { --c: #47604F; } .c3 { --c: #b3401f; } .c4 { --c: #9a7440; } .c5 { --c: #5E3B4E; }
+footer { color: var(--paper); font-family: 'Dot', monospace; font-size: 12px; margin-top: 24px; opacity: .9; }
+footer a { color: var(--paper); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
